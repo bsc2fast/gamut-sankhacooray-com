@@ -33,6 +33,10 @@ Live: https://gamut.sankhacooray.com
   "Sound from keyboard" turns the keyboard's Local Control off and plays the
   corrected notes back on its own voice (quarter tones round to the nearest key).
 
+- "Sources" (book button or I) shows what the scale data rests on: fact
+  cards by topic with numbered citations, the corrections made in the
+  research pass, what is still a guess, and the reference list.
+
 - "Remix a song" (experimental) loads a MIDI file, notes exported from Cadence,
   or the built-in Happy Birthday, shows the scale of each stretch on a
   timeline, and replays it through the synths in any other scale: major turned
@@ -51,6 +55,7 @@ public/
   js/remap.js         scale-to-scale note mapping, key detection (pure logic)
   js/songfile.js      song input: Cadence note export, MIDI file parser, demo
   js/song.js          remix player: scheduler, timeline dock
+  js/sources.js       Sources view: REFS (references), KNOW (fact cards), paging
   js/wheel.js         SVG chromatic wheel with morphing polygon
   js/scene.js         procedural landscapes, particles, camera drift
   js/app.js           state, UI, keyboard, URL hash (#hijaz/D)
@@ -89,4 +94,5 @@ CLOUDFLARE_ACCOUNT_ID=9a1da48a0f61e7cebcba39517856d87e npx wrangler deploy
 - [docs/ASSIST.md](docs/ASSIST.md): the play-along modes, the research behind fading help, and how it differs from existing scale modes
 - [docs/GENRES.md](docs/GENRES.md): scales by genre, the rules for the lists, what the research says and its sources
 - [docs/REMIX.md](docs/REMIX.md): the song remix player, how notes are mapped from one scale to another and why
+- [docs/SOURCES.md](docs/SOURCES.md): the research pass on the scale data, what was corrected, what is still unverified
 - [docs/ROADMAP.md](docs/ROADMAP.md): the MIDI plan (input quantised to the scale, output with pitch-bend microtones), other ideas and known limits

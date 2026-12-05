@@ -9,6 +9,7 @@ index.html ─ app.js ─┬─ scales.js   data + matching
                      ├─ wheel.js    SVG wheel
                      ├─ scene.js    canvas landscape
                      ├─ song.js ─ remap.js, songfile.js   remix player
+                     ├─ sources.js  Sources view (references + fact cards)
                      └─ hue.js ─ http://127.0.0.1:8811 ─ scripts/hue-relay.mjs ─ Hue bridge
 ```
 
@@ -230,6 +231,7 @@ Room lights follow the scene and flash with the music.
   | ↑ / ↓ | region |
   | A–L, 1–9 | play scale degrees |
   | D | drone |
+  | I | Sources view (←/→ topic, ↑/↓ page while open) |
   | Shift+H | Hue lights on/off (connects to the relay the first time) |
   | Esc | close About |
 
@@ -237,6 +239,19 @@ Room lights follow the scene and flash with the music.
   `replaceState`.
 - **Theme:** stored under the `sc-theme` localStorage key. The `--h` CSS
   variable takes the region's hue, which tints the UI.
+
+## sources.js — `Sources(root)`
+
+- `REFS` is the numbered reference list (Vancouver style; DOIs checked
+  against Crossref, URLs loaded). `KNOW` is one card per fact:
+  `topic, title, value, text, refs[], fix?, guess?`. `fix` shows a green
+  "corrected" tag; `guess: true` makes a "What is still a guess" card.
+- The overlay (`#sources`) shows topic pills, a card grid and page dots.
+  Nothing scrolls: `render()` measures the card at its tallest
+  (`.measuring`), works out how many cards fit, pages the rest, then lets the
+  card shrink to the page.
+- When you change a scale's notes, origin or description because of a
+  source, add or update its card and reference. See SOURCES.md.
 
 ## css/app.css
 

@@ -7,6 +7,7 @@ import { Midi } from './midi.js';
 import { MODES, FADE_STAGES, keyMap, resolve, Fader } from './assist.js';
 import { Remix } from './song.js';
 import { fromFile, fromCadence, demo } from './songfile.js';
+import { Sources } from './sources.js';
 
 const $ = id => document.getElementById(id);
 const URL_NOTES = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Fs', 'G', 'Ab', 'A', 'Bb', 'B'];
@@ -653,13 +654,20 @@ $('edit-btn').onclick = () => { state.edit = !state.edit; update(false); };
 $('hue-btn').onclick = () => hue.set(!hue.on);
 $('about-btn').onclick = () => { $('about').hidden = false; };
 $('about').onclick = () => { $('about').hidden = true; };
+const sources = Sources($('sources'));
+$('sources-btn').onclick = () => sources.open(true);
+$('sources-close').onclick = () => sources.open(false);
+$('sources').onclick = e => { if (e.target === $('sources')) sources.open(false); };
+$('about-sources').onclick = e => { e.preventDefault(); e.stopPropagation(); $('about').hidden = true; sources.open(true); };
 engine.onNote(() => {});
 
 addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey || e.target.tagName === 'INPUT') return;
   if (e.key === 'H') { hue.lights.length ? hue.set(!hue.on) : hue.connect(); return; }
   const k = e.key.toLowerCase();
-  if (k === 'escape') { $('about').hidden = true; openAssist(false); openSong(false); return; }
+  if (k === 'escape') { $('about').hidden = true; openAssist(false); openSong(false); sources.open(false); return; }
+  if (k === 'i') { sources.open(!sources.isOpen); return; }
+  if (sources.isOpen) { if (sources.key(k)) e.preventDefault(); return; }
   if (k === 'r') { openSong($('song-open').hidden); return; }
   if (k === 'm') { openAssist($('assist').hidden); return; }
   if (k === ' ') { e.preventDefault(); play(); return; }
