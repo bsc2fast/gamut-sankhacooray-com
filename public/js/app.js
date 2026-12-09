@@ -653,19 +653,28 @@ $('drone-btn').onclick = () => {
 $('edit-btn').onclick = () => { state.edit = !state.edit; update(false); };
 $('hue-btn').onclick = () => hue.set(!hue.on);
 $('about-btn').onclick = () => { $('about').hidden = false; };
-$('about').onclick = () => { $('about').hidden = true; };
+$('about').onclick = () => closeAbout();
 const sources = Sources($('sources'));
 $('sources-btn').onclick = () => sources.open(true);
 $('sources-close').onclick = () => sources.open(false);
 $('sources').onclick = e => { if (e.target === $('sources')) sources.open(false); };
-$('about-sources').onclick = e => { e.preventDefault(); e.stopPropagation(); $('about').hidden = true; sources.open(true); };
+// About holds the teaser video: the file is fetched on the first play, and closing pauses it.
+const tourVideo = $('tour-video');
+const closeAbout = () => { tourVideo.pause(); $('about').hidden = true; };
+$('tour-play').onclick = () => {
+  tourVideo.src = tourVideo.dataset.src; tourVideo.controls = true;
+  $('tour-play').hidden = true; tourVideo.play().catch(() => {});
+};
+$('about-tour').onclick = e => e.stopPropagation();
+$('about-sources').onclick = e => { e.preventDefault(); e.stopPropagation(); closeAbout(); sources.open(true); };
 engine.onNote(() => {});
 
 addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey || e.target.tagName === 'INPUT') return;
   if (e.key === 'H') { hue.lights.length ? hue.set(!hue.on) : hue.connect(); return; }
   const k = e.key.toLowerCase();
-  if (k === 'escape') { $('about').hidden = true; openAssist(false); openSong(false); sources.open(false); return; }
+  if (k === 'escape') { closeAbout(); openAssist(false); openSong(false); sources.open(false); return; }
+  if (!$('about').hidden && !tourVideo.paused) return;   // the player owns the keys while it plays
   if (k === 'i') { sources.open(!sources.isOpen); return; }
   if (sources.isOpen) { if (sources.key(k)) e.preventDefault(); return; }
   if (k === 'r') { openSong($('song-open').hidden); return; }

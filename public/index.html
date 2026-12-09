@@ -139,25 +139,34 @@
 </main>
 
 <div class="overlay" id="about" hidden>
-  <div class="about-card">
-    <h2>Gamut</h2>
-    <p>Every scale is a shape. The wheel holds the twelve notes, with C on top. Lines join the notes the scale uses, and microtones sit between the sockets at their true angle. Every sound is synthesised in your browser.</p>
-    <div class="keys">
-      <span><kbd>Space</kbd>Play or stop</span>
-      <span><kbd>←</kbd><kbd>→</kbd>Scale</span>
-      <span><kbd>↑</kbd><kbd>↓</kbd>Region or genre</span>
-      <span><kbd>A</kbd>…<kbd>L</kbd>Play notes</span>
-      <span><kbd>D</kbd>Drone</span>
-      <span><kbd>M</kbd>Play along</span>
-      <span><kbd>R</kbd>Remix a song</span>
-      <span><kbd>I</kbd>Sources</span>
-      <span><kbd>Esc</kbd>Close</span>
+  <div class="about-card about-wide" role="dialog" aria-label="About Gamut">
+    <div class="about-text">
+      <h2>Gamut</h2>
+      <p>Every scale is a shape. The wheel holds the twelve notes, with C on top. Lines join the notes the scale uses, and microtones sit between the sockets at their true angle. Every sound is synthesised in your browser.</p>
+      <div class="keys">
+        <span><kbd>Space</kbd>Play or stop</span>
+        <span><kbd>←</kbd><kbd>→</kbd>Scale</span>
+        <span><kbd>↑</kbd><kbd>↓</kbd>Region or genre</span>
+        <span><kbd>A</kbd>…<kbd>L</kbd>Play notes</span>
+        <span><kbd>D</kbd>Drone</span>
+        <span><kbd>M</kbd>Play along</span>
+        <span><kbd>R</kbd>Remix a song</span>
+        <span><kbd>I</kbd>Sources</span>
+        <span><kbd>Esc</kbd>Close</span>
+      </div>
+      <p class="muted">Remix a song: press R or the music button. Load a tune, pick any scale, and hear it move there, major to minor, pop to Hijaz.</p>
+      <p class="muted">Philips Hue: run the local relay from the repo, then press Shift+H. The room takes the scene's colours and flashes with every note.</p>
+      <p class="muted">MIDI keyboard: press M or the keyboard button. Choose how keys outside the scale behave, or let the help fade as you improve.</p>
+      <p class="muted">Sources: press I or <a href="#" id="about-sources">see what the scales rest on</a>, with corrections and open questions.</p>
+      <p class="muted">Made by <a href="https://sankhacooray.com">Sankha Cooray</a></p>
     </div>
-    <p class="muted">Remix a song: press R or the music button. Load a tune, pick any scale, and hear it move there, major to minor, pop to Hijaz.</p>
-    <p class="muted">Philips Hue: run the local relay from the repo, then press Shift+H. The room takes the scene's colours and flashes with every note.</p>
-    <p class="muted">MIDI keyboard: press M or the keyboard button. Choose how keys outside the scale behave, or let the help fade as you improve.</p>
-    <p class="muted">Sources: press I or <a href="#" id="about-sources">see what the scales rest on</a>, with corrections and open questions.</p>
-    <p class="muted">Made by <a href="https://sankhacooray.com">Sankha Cooray</a></p>
+    <div class="about-tour" id="about-tour">
+      <div class="tour-frame">
+        <video id="tour-video" playsinline preload="none" poster="/media/gamut-teaser-poster.jpg" data-src="/media/gamut-teaser.mp4" aria-label="Gamut in one minute"></video>
+        <button class="tour-play" id="tour-play" aria-label="Watch Gamut in one minute"><span class="tour-disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.8v12.4a.8.8 0 0 0 1.2.7l10-6.2a.8.8 0 0 0 0-1.4l-10-6.2a.8.8 0 0 0-1.2.7Z" fill="currentColor"/></svg></span></button>
+      </div>
+      <p class="tour-cap">Watch Gamut in one minute</p>
+    </div>
   </div>
 </div>
 
