@@ -45,7 +45,7 @@ for i, s in enumerate(scenes):
     start, end = t0[a], t1[b - 1]
     # Keep a little air around the line, but never reach into the neighbouring line.
     lo = max(start - 0.05, (t1[spans[i - 1][1] - 1] + start) / 2 if i else 0)
-    hi = min(end + 0.25, (end + t0[spans[i + 1][0]]) / 2 if i + 1 < len(scenes) else end + 0.25)
+    hi = min(end + 0.25, (end + t0[spans[i + 1][0]]) / 2 if i + 1 < len(scenes) else t1[-1])
     d = hi - lo
     # Trim inside the filter chain and reset the clock, so the fades are timed from the cut, not from the full take.
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(full),
