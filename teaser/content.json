@@ -1,0 +1,41 @@
+{
+  "title": "Gamut",
+  "tagline": "Scales of the world",
+  "captions": {
+    "shape": "Every scale is a shape you can hear",
+    "world": "250 scales · 12 regions · true quarter tones",
+    "genre": "Or browse by genre: 19 of them",
+    "same": "One shape, many names",
+    "draw": "Draw a shape. See what the world calls it",
+    "play": "Play along on a MIDI keyboard. Wrong notes snap to the scale",
+    "remix": "Remix any song into another scale",
+    "sources": "Every fact has a source",
+    "themes": "Light and dark themes"
+  },
+  "end": {
+    "url": "gamut.sankhacooray.com",
+    "line": "Free, in your browser"
+  },
+  "voice": {
+    "name": "bf_emma",
+    "lang": "en-gb",
+    "speed": 1.0,
+    "lines": {
+      "title": "Gamut. Scales of the world.",
+      "shape": "Every scale is a shape you can hear.",
+      "world": "Two hundred and fifty scales from twelve regions, with true quarter tones.",
+      "genre": "Or browse by genre, from klezmer to Indian film music.",
+      "same": "One shape often has many names around the world.",
+      "draw": "Draw your own shape, and see what the world calls it.",
+      "play": "Play along on a MIDI keyboard. Wrong notes snap to the scale.",
+      "remix": "Remix any song into another scale.",
+      "sources": "Every fact has a source.",
+      "end": "Gamut. Free, in your browser."
+    },
+    "eleven": {
+      "name": "Lily",
+      "voiceId": "pFZP5JQG7iQjIQuC4Bku",
+      "model": "eleven_v3"
+    }
+  }
+}

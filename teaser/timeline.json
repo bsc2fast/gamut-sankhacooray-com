@@ -1,0 +1,115 @@
+{
+  "titleSeconds": 3.4,
+  "endSeconds": 4.5,
+  "padVolume": 0.3,
+  "scenes": [
+    {
+      "caption": "shape",
+      "shots": [
+        [
+          "01-shape",
+          1.5,
+          3.7
+        ],
+        [
+          "02-hijaz",
+          1.5,
+          3.9
+        ]
+      ]
+    },
+    {
+      "caption": "world",
+      "shots": [
+        [
+          "03-world",
+          0.4,
+          6.6
+        ]
+      ]
+    },
+    {
+      "caption": "genre",
+      "shots": [
+        [
+          "04-genre",
+          3.0,
+          2.7
+        ],
+        [
+          "04-genre",
+          7.5,
+          2.7
+        ],
+        [
+          "04-genre",
+          11.9,
+          2.3
+        ]
+      ]
+    },
+    {
+      "caption": "same",
+      "shots": [
+        [
+          "05-same",
+          0.2,
+          6.6
+        ]
+      ]
+    },
+    {
+      "caption": "draw",
+      "shots": [
+        [
+          "06-draw",
+          2.9,
+          5.4
+        ]
+      ]
+    },
+    {
+      "caption": "play",
+      "shots": [
+        [
+          "07-play",
+          0.3,
+          6.3
+        ]
+      ]
+    },
+    {
+      "caption": "remix",
+      "shots": [
+        [
+          "08-remix",
+          7.7,
+          6.6
+        ]
+      ]
+    },
+    {
+      "caption": "sources",
+      "shots": [
+        [
+          "09-sources",
+          1.0,
+          3.3
+        ]
+      ]
+    },
+    {
+      "caption": "themes",
+      "shots": [
+        [
+          "09-sources",
+          5.0,
+          2.4
+        ]
+      ]
+    }
+  ],
+  "clipVolume": 0.45,
+  "voiceVolume": 1.0,
+  "voiceDelay": 0.35
+}

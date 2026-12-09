@@ -1,0 +1,17 @@
+node_modules/
+clips/
+frames/
+out/
+renders/
+.venv-tts/
+voice/models/
+# generated or machine-local
+node_modules
+.venv-tts
+.hyperframes/
+index.html
+voice/*.wav
+voice/full.mp3
+voice/alignment.json
+voice/durations.json
+voice/kokoro/

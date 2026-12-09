@@ -1,0 +1,16 @@
+{
+  "name": "teaser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "hyperframes": "^0.10.23",
+    "playwright": "^1.65.2"
+  }
+}
