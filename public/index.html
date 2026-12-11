@@ -179,12 +179,19 @@
 
   <!-- Real links to the sibling music apps, so a crawler (and a reader without JS) sees them.
        cdn.sankhacooray.com/js/sankha-apps.js replaces them with the shared app bar on load. -->
-  <nav id="scn-apps" data-suite="music" aria-label="Sankha's music apps">
-    <a href="https://music.sankhacooray.com/">Music</a>
-    <a href="https://conduct.sankhacooray.com/">Conduct</a>
-    <a href="https://aruth.sankhacooray.com/">Aruth</a>
-    <a href="https://cadence.sankhacooray.com/">Cadence</a>
-  </nav>
+  <footer class="foot">
+    <span class="foot-start">Gamut by <a href="https://sankhacooray.com">Sankha Cooray</a></span>
+    <nav id="scn-apps" data-suite="music" aria-label="Sankha's music apps">
+      <a href="https://music.sankhacooray.com/">Music</a>
+      <a href="https://conduct.sankhacooray.com/">Conduct</a>
+      <a href="https://aruth.sankhacooray.com/">Aruth</a>
+      <a href="https://cadence.sankhacooray.com/">Cadence</a>
+    </nav>
+    <span class="foot-end">
+      <button class="foot-link" id="foot-sources" type="button">Sources</button>
+      <button class="foot-link" id="foot-about" type="button">About</button>
+    </span>
+  </footer>
 </main>
 
 <div class="overlay" id="about" hidden>

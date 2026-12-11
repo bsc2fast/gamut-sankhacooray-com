@@ -656,6 +656,8 @@ $('about-btn').onclick = () => { $('about').hidden = false; };
 $('about').onclick = () => closeAbout();
 const sources = Sources($('sources'));
 $('sources-btn').onclick = () => sources.open(true);
+$('foot-sources').onclick = () => sources.open(true);
+$('foot-about').onclick = () => { $('about').hidden = false; };
 $('sources-close').onclick = () => sources.open(false);
 $('sources').onclick = e => { if (e.target === $('sources')) sources.open(false); };
 // About holds the teaser video: the file is fetched on the first play, and closing pauses it.
